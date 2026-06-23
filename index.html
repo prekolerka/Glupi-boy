@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Glupi-boy</title>
+</head>
+<body>
+    <div class="game">
+  <img class="room" src="./assets/room.png" alt="Комната">
+
+  <button class="hotspot hotspot--door" data-object="door"></button>
+  <button class="hotspot hotspot--note" data-object="note"></button>
+  <button class="hotspot hotspot--picture" data-object="picture"></button>
+  <button class="hotspot hotspot--chest" data-object="chest"></button>
+  <button class="hotspot hotspot--mirror" data-object="mirror"></button>
+  <button class="hotspot hotspot--vent" data-object="vent"></button>
+
+  <div class="dialog">
+    <img src="./assets/boy-portrait.png" alt="">
+    <div>
+      <h3>Глупи мальчик</h3>
+      <p>Блин, я не понял… а это куда?</p>
+    </div>
+  </div>
+
+  <div class="inventory">
+    <div class="slot"></div>
+    <div class="slot"></div>
+    <div class="slot"></div>
+  </div>
+</div>
+
+<div class="modal hidden" id="noteModal">
+  <div class="modal__content">
+    <button class="modal__close">×</button>
+    <img src="./assets/note-1.png" alt="Записка">
+  </div>
+</div>
+
+<div class="modal hidden" id="lockModal">
+  <div class="modal__content modal__content--lock">
+    <button class="modal__close">×</button>
+
+    <div class="lock">
+      <div class="lock__display" id="lockDisplay">0000</div>
+
+      <div class="lock__buttons">
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button class="clear">C</button>
+        <button>0</button>
+        <button class="enter">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
